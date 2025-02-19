@@ -26,7 +26,8 @@
 <h1><strong>🔹 High-Level Architecture Design</strong></h1>
 <p>This API layer should act as a <strong>centralized data aggregator</strong>, handling <strong>queries, optimizations, and security</strong>.</p>
 <h2><strong>🚀 Proposed Architecture</strong></h2>
-<pre><code>        ┌──────────────────────────┐
+<pre><code>
+                   ┌──────────────────────────┐
                    │    Client Applications   │
                    │  (Web, Mobile, Analytics)│
                    └────────────┬────────────┘
