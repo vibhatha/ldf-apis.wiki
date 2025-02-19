@@ -1,7 +1,3 @@
-Great! Let's break it down into three structured parts so you can **learn and implement** step by step.  
-
----
-
 # **📌 Learning Plan:**
 ### **1️⃣ Implementing a GraphQL API with Django ORM (No REST Calls)**
 - Setting up **GraphQL in Django** using **Graphene-Django**.
