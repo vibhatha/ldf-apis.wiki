@@ -107,9 +107,3 @@ Blob Storage | REST API | Python API
 ✅ <strong>Security:</strong> Authentication &amp; access control via API Gateway.<br>
 ✅ <strong>Performance:</strong> Uses <strong>caching, batching, and background jobs</strong>.</p>
 <hr>
-<h1><strong>📌 Next Steps</strong></h1>
-<p>Would you like:
-1️⃣ A <strong>GraphQL Implementation Example</strong> using <strong>Ballerina / Apollo</strong>?<br>
-2️⃣ A <strong>Microservices Breakdown</strong> for the Django + Neo4j setup?<br>
-3️⃣ An <strong>End-to-End Deployment Plan</strong> using Kubernetes?</p>
-
