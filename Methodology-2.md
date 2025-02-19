@@ -1,5 +1,4 @@
-That’s a great question! **Does calling Django REST API from a GraphQL API make sense?** Or does it lead to **overfetching and underfetching** issues? Let’s analyze this carefully.
-
+<h1><strong> Result of a Discussion with ChatGPT </strong></h1>
 ---
 
 # **📌 The Issue with Calling Django REST from GraphQL**
