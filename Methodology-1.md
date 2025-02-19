@@ -39,17 +39,17 @@
                                 │
    ┌────────────────────────────▼────────────────────────────┐
    │               API Gateway / Federation Layer            │
-   │ (Manages Authentication, Rate Limiting, Logging)       │
-   └───────────────┬──────────────┬──────────────┬──────────┘
+   │ (Manages Authentication, Rate Limiting, Logging)        │
+   └───────────────┬──────────────┬──────────────┬──────────-┘
                    │              │              │
    ┌──────────────▼────────┐  ┌───▼──────────┐  ┌───▼──────────┐
-   │ Django Backend (REST)  │  │ Neo4j Backend │  │  Redis Cache  │
-   │ (PostgreSQL ORM)       │  │ (Cypher APIs) │  │ (Session, KV) │
+   │ Django Backend (REST) │  │ Neo4j Backend│. │Redis Cache   │
+   │ (PostgreSQL ORM)      │  │ (Cypher APIs │. | (Session, KV)│
    └──────────────┬────────┘  └───┬──────────┘  └───┬──────────┘
                   │               │                 │
    ┌──────────────▼──────────┐ ┌───▼───────────┐ ┌───▼────────────┐
-   │ PostgreSQL Database      │ │ Neo4j GraphDB │ │ Blob Storage   │
-   │ (Relational Data)        │ │ (Graph Data)  │ │ (Files, JSON)  │
+   │ PostgreSQL Database     │ │ Neo4j GraphDB │ │ Blob Storage   │
+   │ (Relational Data)       │ │ (Graph Data)  │ │ (Files, JSON)  │
    └─────────────────────────┘ └───────────────┘ └────────────────┘
 </code></pre>
 <hr>
