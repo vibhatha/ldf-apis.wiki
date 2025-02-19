@@ -146,5 +146,3 @@ http://localhost:8000/graphql
 1️⃣ Would you like **a complete implementation of this setup** in a Django project?  
 2️⃣ Need help **deploying this GraphQL API** in Kubernetes?  
 3️⃣ Want to explore **GraphQL Federation for Microservices**?  
-
-Let’s refine the architecture further! 🚀
