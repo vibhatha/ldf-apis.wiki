@@ -2,6 +2,7 @@
 
 # Approximation of the Architecture
 
+```
                    ┌───────────────────────────┐
                    │    Client (Web/Mobile)    │
                    └────────────┬─────────────-┘
@@ -24,6 +25,4 @@
    │              🗄️ Database & Storage Layer              │
    │  (PostgreSQL, DynamoDB, S3, Redis, Kafka, SQS, etc.)  │
    └──────────────────────────────────────────────────────┘
-
-
-
+```
